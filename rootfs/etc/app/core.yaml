@@ -146,209 +146,209 @@ proxy-providers:
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   kr:
     type: file
     path: /tmp/lists/kr.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   us:
     type: file
     path: /tmp/lists/us.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   ca:
     type: file
     path: /tmp/lists/ca.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   vn:
     type: file
     path: /tmp/lists/vn.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   th:
     type: file
     path: /tmp/lists/th.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   mx:
     type: file
     path: /tmp/lists/mx.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   ar:
     type: file
     path: /tmp/lists/ar.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   ae:
     type: file
     path: /tmp/lists/ae.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   ec:
     type: file
     path: /tmp/lists/ec.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   hu:
     type: file
     path: /tmp/lists/hu.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   ua:
     type: file
     path: /tmp/lists/ua.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
   ru:
     type: file
     path: /tmp/lists/ru.yaml
     health-check:
       enable: true
       url: http://www.gstatic.com/generate_204
-      interval: 10
+      interval: 300
       timeout: 8000
-      lazy: false
+      lazy: true
 proxy-groups:
   - name: HOME-JP
     type: fallback
     use:
       - jp
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-KR
     type: fallback
     use:
       - kr
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-US
     type: fallback
     use:
       - us
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-CA
     type: fallback
     use:
       - ca
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-VN
     type: fallback
     use:
       - vn
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-TH
     type: fallback
     use:
       - th
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-MX
     type: fallback
     use:
       - mx
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-AR
     type: fallback
     use:
       - ar
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-AE
     type: fallback
     use:
       - ae
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-EC
     type: fallback
     use:
       - ec
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-HU
     type: fallback
     use:
       - hu
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-UA
     type: fallback
     use:
       - ua
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
   - name: HOME-RU
     type: fallback
     use:
       - ru
     url: "http://www.gstatic.com/generate_204"
-    interval: 10
-    lazy: false
+    interval: 300
+    lazy: true
 rules:
   - IN-NAME,in-jp,HOME-JP
   - IN-NAME,in-kr,HOME-KR
