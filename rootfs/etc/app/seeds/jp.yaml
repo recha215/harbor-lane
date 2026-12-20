@@ -7,6 +7,8 @@ proxies:
     proto: tcp
     cipher: AES-128-CBC
     auth: SHA1
+    username: vpn
+    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -93,6 +95,8 @@ proxies:
     proto: tcp
     cipher: AES-128-CBC
     auth: SHA1
+    username: vpn
+    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -179,6 +183,8 @@ proxies:
     proto: tcp
     cipher: AES-128-CBC
     auth: SHA1
+    username: vpn
+    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
@@ -265,6 +271,8 @@ proxies:
     proto: tcp
     cipher: AES-128-CBC
     auth: SHA1
+    username: vpn
+    password: vpn
     ca: |
       -----BEGIN CERTIFICATE-----
       MIIFazCCA1OgAwIBAgIRAIIQz7DSQONZRGPgu2OCiwAwDQYJKoZIhvcNAQELBQAw
